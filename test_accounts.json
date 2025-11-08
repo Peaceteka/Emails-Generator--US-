@@ -1,0 +1,37 @@
+[
+  {
+    "first_name": "Jill",
+    "last_name": "Diaz",
+    "username": "jdiaz",
+    "email": "jdiaz@example.com",
+    "password": "0L!FL%Wqs!G@"
+  },
+  {
+    "first_name": "Anthony",
+    "last_name": "Ray",
+    "username": "anthony149",
+    "email": "anthony149@example.com",
+    "password": "dYGrK%2K6BZL"
+  },
+  {
+    "first_name": "William",
+    "last_name": "Yang",
+    "username": "wyang",
+    "email": "wyang@example.com",
+    "password": "eMuzr47kJsf#"
+  },
+  {
+    "first_name": "Tammy",
+    "last_name": "Chase",
+    "username": "tammychase",
+    "email": "tammychase@example.com",
+    "password": "Y26@pXoVAQ5s"
+  },
+  {
+    "first_name": "Kristin",
+    "last_name": "Martinez",
+    "username": "kristin599",
+    "email": "kristin599@example.com",
+    "password": "WtunfC6@P@St"
+  }
+]
